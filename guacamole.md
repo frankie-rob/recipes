@@ -4,4 +4,5 @@
 * lime
 * salt
 * pork
+* beef
 ## Instructions
