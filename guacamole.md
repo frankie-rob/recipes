@@ -6,3 +6,5 @@
 * pork
 * beef
 ## Instructions
+* hi
+* bye
